@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerfpdate",
+        "uuid": 16798914,
+        "checksum": "4hdw1q"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
